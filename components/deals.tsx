@@ -72,6 +72,10 @@ const dealsRaw = [
   { image: "/images/deals/brunswick.jpeg", type: "PURCHASE", amount: "$100,750", city: "Brunswick", state: "GA" },
   { image: "/images/deals/milwaukee-12th.jpeg", type: "PURCHASE", amount: "$97,500", city: "Milwaukee", state: "WI" },
   { image: "/images/deals/milwaukee-49th.jpeg", type: "REFINANCE", amount: "$60,000", city: "Milwaukee", state: "WI" },
+  { image: "/images/deals/canonsburg.jpeg", type: "REFINANCE", amount: "$8,200,000", city: "Canonsburg", state: "PA" },
+  { image: "/images/deals/columbus.png", type: "PURCHASE", amount: "$1,740,000", city: "Columbus", state: "MS" },
+  { image: "/images/deals/clarkston.webp", type: "PURCHASE", amount: "$153,400", city: "Clarkston", state: "MI" },
+  { image: "/images/deals/green-lake.jpeg", type: "REFINANCE", amount: "$95,000", city: "Green Lake", state: "WI" },
 ]
 
 const deals = [...dealsRaw].sort((a, b) => {
